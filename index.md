@@ -1,6 +1,6 @@
 # Datenschutz und Support
 
-Stand: 7. November 2026
+Stand: 25. Dezember 2026
 
 Diese Erklärung gilt für alle Apps, die ich, Zackory Strbak, im App Store veröffentliche. Welche das sind und was jede davon auf deinem Gerät speichert, steht unten unter [Die Apps](#die-apps).
 
@@ -56,6 +56,34 @@ Löschen: lange auf den Punktestand drücken und „Punkte zurücksetzen“ wäh
 Dateien im Finder ausschneiden und einfügen, für den Mac. Keine Internetverbindung. Die App reagiert nur auf ihre Tastenkürzel, solange der Finder im Vordergrund ist; andere Eingaben werden weder gespeichert noch weitergegeben. Den Inhalt deiner Zwischenablage liest sie nicht, sie prüft nur, ob dort Dateien liegen und wie viele. Dafür braucht sie die Freigaben „Eingabeüberwachung“ und „Bedienungshilfen“, die du in den Systemeinstellungen jederzeit entziehen kannst.
 
 Lokal gespeichert: die gewählten Tastenkürzel. Löschen: die App löschen, dann ist alles weg.
+
+### Schneewecker
+
+Sagt am Abend, ob du morgen früh Schnee räumen oder streuen musst, und stellt dann deinen Wecker. Für iPhone.
+
+Internet: Um die Vorhersage und die amtlichen Warnungen für deinen Ort zu bekommen, fragt die App abends, nachts und beim Öffnen bei Bright Sky (api.brightsky.dev, Deutschland; liefert die Daten des Deutschen Wetterdienstes) und bei Open-Meteo (api.open-meteo.com, Schweiz) an. Mitgeschickt wird nur dein Ort als Koordinaten, auf zwei Nachkommastellen gerundet (etwa 1 km), dazu die üblichen Angaben einer Abfrage. Wie jeder Webserver sehen die Anbieter dabei deine IP-Adresse und den Zeitpunkt. Open-Meteo gibt an, IP-Adressen und Protokolle nicht weiterzugeben und nach 90 Tagen zu löschen. Zu Bright Sky habe ich keine veröffentlichten Angaben zu Protokollen gefunden. Cookies verwendet die App nicht, und an mich geht nichts.
+
+Ortssuche: Gibst du einen Ortsnamen ein, fragt die App bei Open-Meteo (geocoding-api.open-meteo.com) nach passenden Orten. Postleitzahlen sucht sie in einer mitgelieferten Liste auf dem Gerät. Suchst du ausdrücklich nach einer Adresse, wird sie einmalig an Apples Kartendienst geschickt; dafür gilt Apples Datenschutzrichtlinie. Die Adresse speichert die App nicht, nur den daraus gerundeten Ort.
+
+Standort: Nur wenn du ihn erlaubst, und nur, um deinen Ort zu bestimmen. Gespeichert wird er gerundet (etwa 1 km), zusammen mit dem Ortsnamen und dem Bundesland für die Feiertage.
+
+Wecker und Mitteilungen: Den Wecker stellt die App über die Weckfunktion des iPhones (AlarmKit), die Mitteilungen am Abend sind lokale Mitteilungen. Dafür wird nichts übers Internet geschickt.
+
+Lokal gespeichert: dein gerundeter Ort mit Name und Bundesland, deine Weckzeiten und Einstellungen, die zuletzt abgerufene Vorhersage und Warnlage, ein Protokoll der letzten Prüfungen (Zeitpunkt, Auslöser, Ergebnis, Gründe, Wetterwerte und Warnungen), welche Wecker die App gestellt hat, ob sie ausgeschaltet ist oder morgen nicht wecken soll, und dass du die Einrichtung abgeschlossen hast.
+
+Löschen: In der App unter Einstellungen mit „Alle Daten löschen“, oder die App löschen, dann ist alles auf dem Gerät weg.
+
+### Tastenlupe
+
+Eine Tastatur mit großen Handytasten, die du in allen Apps benutzen kannst. Für iPhone.
+
+Was du schreibst: Die Tastatur speichert deinen Text nicht und verschickt ihn nicht. Sie liest nur die Zeichen vor der Schreibmarke, um Buchstaben richtig zu ersetzen und am Satzanfang groß zu schreiben. Danach sind sie vergessen.
+
+Internet: Weder die App noch die Tastatur stellt eine Verbindung her. „Vollen Zugriff“ verlangt die Tastatur nicht. In Passwortfeldern zeigt das iPhone immer seine eigene Tastatur.
+
+Lokal gespeichert: deine Einstellungen (zum Beispiel Tastengröße, Schriftgröße, Tippgeschwindigkeit, Sprachen und Emojis), die zuletzt benutzte Sprache und ob du den Hinweis zur Weltkugel schon gesehen hast. Die App prüft außerdem, ob die Tastatur in den iPhone-Einstellungen eingeschaltet ist, und speichert das nicht.
+
+Löschen: Lösche die App, dann ist alles auf dem Gerät weg.
 
 ## Support
 
