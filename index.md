@@ -1,6 +1,6 @@
 # Datenschutz und Support
 
-Stand: 26. Dezember 2026
+Stand: 28. Dezember 2026
 
 Diese Erklärung gilt für alle Apps, die ich, Zackory Strbak, im App Store veröffentliche. Welche das sind und was jede davon auf deinem Gerät speichert, steht unten unter [Die Apps](#die-apps).
 
@@ -97,6 +97,20 @@ Wecker und Mitteilungen: Den Wecker stellt die App über die Weckfunktion des iP
 Lokal gespeichert: dein gerundeter Ort mit Name und Bundesland, deine Weckzeiten und Einstellungen, die zuletzt abgerufene Vorhersage und Warnlage, ein Protokoll der letzten Prüfungen (Zeitpunkt, Auslöser, Ergebnis, Gründe, Wetterwerte und Warnungen), welche Wecker die App gestellt hat, ob sie ausgeschaltet ist oder morgen nicht wecken soll, und dass du die Einrichtung abgeschlossen hast.
 
 Löschen: In der App unter Einstellungen mit „Alle Daten löschen“, oder die App löschen, dann ist alles auf dem Gerät weg.
+
+### Fratzapp
+
+Verformt und bemalt dein Gesicht live im Kamerabild, für iPhones mit Face ID. Keine Internetverbindung.
+
+Kamera und Gesicht: Damit die Filter auf deinem Gesicht sitzen, wertet Fratzapp das Bild der Frontkamera aus, dazu die Form deines Gesichts und die Entfernung, die die Face-ID-Kamera misst. Hältst du eine Hand vors Gesicht, erkennt es auch ihre Umrisse, damit der Bart dahinter bleibt. Das geschieht nur auf deinem iPhone und nur, solange die Kamera in Fratzapp läuft. Die App erkennt nicht, wer du bist, und hat keinen Zugriff auf die Daten von Face ID. Kamerabild und Gesichtsform werden nicht gespeichert, nicht weitergegeben und nicht für Werbung benutzt. Die kleinen Vorschaubilder der Gesichter liegen nur im Arbeitsspeicher und verschwinden, sobald du die App verlässt.
+
+Grundlage: Soweit dabei personenbezogene Daten verarbeitet werden, geschieht das mit deiner Einwilligung (Art. 6 Abs. 1 Buchstabe a DSGVO), die du mit der Kamera-Erlaubnis gibst. Du kannst sie jederzeit in den iPhone-Einstellungen unter „Apps“ und „Fratzapp“ zurücknehmen.
+
+Fotos und Sticker: Ein Foto wird erst gespeichert, wenn du „Sichern“ antippst. Dafür darf die App Fotos hinzufügen, deine vorhandenen Fotos sieht sie nicht. Beim Sticker sucht dein iPhone den Kopf im Foto, ebenfalls ohne Internet. Teilst du ein Foto oder kopierst du einen Sticker, entscheidest du, wohin er geht. Dort gelten die Datenschutzregeln der App, die du auswählst.
+
+Lokal gespeichert: das zuletzt gewählte Gesicht, die Stärke, der Look, deine Extras, deine Brille mit Größe und Höhe und dass du die Begrüßung gesehen hast.
+
+Löschen: „Einstellungen zurücksetzen“ in der App setzt Gesicht, Stärke, Look, Extras und Brille zurück. Löschst du die App, ist alles weg. Gesicherte Fotos bleiben in der Fotos-App.
 
 ### Tastenlupe
 
