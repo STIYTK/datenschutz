@@ -1,6 +1,6 @@
 # Datenschutz und Support
 
-Stand: 28. Dezember 2026
+Stand: 29. Dezember 2026
 
 Diese Erklärung gilt für alle Apps, die ich, Zackory Strbak, im App Store veröffentliche. Welche das sind und was jede davon auf deinem Gerät speichert, steht unten unter [Die Apps](#die-apps).
 
@@ -102,7 +102,7 @@ Löschen: In der App unter Einstellungen mit „Alle Daten löschen“, oder die
 
 Verformt und bemalt dein Gesicht live im Kamerabild, für iPhones mit Face ID. Keine Internetverbindung.
 
-Kamera und Gesicht: Damit die Filter auf deinem Gesicht sitzen, wertet Fratzapp das Bild der Frontkamera aus, dazu die Form deines Gesichts und die Entfernung, die die Face-ID-Kamera misst. Hältst du eine Hand vors Gesicht, erkennt es auch ihre Umrisse, damit der Bart dahinter bleibt. Das geschieht nur auf deinem iPhone und nur, solange die Kamera in Fratzapp läuft. Die App erkennt nicht, wer du bist, und hat keinen Zugriff auf die Daten von Face ID. Kamerabild und Gesichtsform werden nicht gespeichert, nicht weitergegeben und nicht für Werbung benutzt. Die kleinen Vorschaubilder der Gesichter liegen nur im Arbeitsspeicher und verschwinden, sobald du die App verlässt.
+Kamera und Gesicht: Damit die Filter auf deinem Gesicht sitzen, wertet Fratzapp das Bild der Frontkamera aus, dazu die Form deines Gesichts und die Entfernung, die die Face-ID-Kamera misst. Hältst du eine Hand vors Gesicht, erkennt es auch ihre Umrisse, damit der Bart dahinter bleibt. Das geschieht nur auf deinem iPhone und nur, solange die Kamera in Fratzapp läuft. Die App erkennt nicht, wer du bist, und hat keinen Zugriff auf die Daten von Face ID. Kamerabild und Gesichtsform werden nicht gespeichert, nicht weitergegeben und nicht für Werbung benutzt.
 
 Grundlage: Soweit dabei personenbezogene Daten verarbeitet werden, geschieht das mit deiner Einwilligung (Art. 6 Abs. 1 Buchstabe a DSGVO), die du mit der Kamera-Erlaubnis gibst. Du kannst sie jederzeit in den iPhone-Einstellungen unter „Apps“ und „Fratzapp“ zurücknehmen.
 
