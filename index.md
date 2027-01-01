@@ -1,6 +1,6 @@
 # Datenschutz und Support
 
-Stand: 29. Dezember 2026
+Stand: 1. Januar 2027
 
 Diese Erklärung gilt für alle Apps, die ich, Zackory Strbak, im App Store veröffentliche. Welche das sind und was jede davon auf deinem Gerät speichert, steht unten unter [Die Apps](#die-apps).
 
@@ -111,6 +111,14 @@ Fotos und Sticker: Ein Foto wird erst gespeichert, wenn du „Sichern“ antipps
 Lokal gespeichert: das zuletzt gewählte Gesicht, die Stärke, der Look, deine Extras, deine Brille mit Größe und Höhe und dass du die Begrüßung gesehen hast.
 
 Löschen: „Einstellungen zurücksetzen“ in der App setzt Gesicht, Stärke, Look, Extras und Brille zurück. Löschst du die App, ist alles weg. Gesicherte Fotos bleiben in der Fotos-App.
+
+### Wellenbrecher
+
+Ein Spiel für iPhone: Horden abwehren und Verstärkungen freischießen. Keine Internetverbindung, keine Käufe, keine Werbung.
+
+Lokal gespeichert: dein Fortschritt (geschaffte Runden, Sterne, Münzen, Stufen der Werkstatt und Bestwerte), die pausierte Runde und deine Einstellungen (Schwierigkeit, Ton, Musik, Vibration, Bildrate und Bewegung).
+
+Löschen: „Spielstand zurücksetzen“ in den Einstellungen des Spiels löscht deinen Fortschritt. Löschst du die App, ist alles auf dem Gerät weg.
 
 ### Tastenlupe
 
